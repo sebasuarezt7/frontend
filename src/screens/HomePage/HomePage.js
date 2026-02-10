@@ -2,7 +2,7 @@ import styles from "./HomePage.module.css";
 import { useState } from "react";
 import HomeCatImage from "../../assets/images/HomeCatImage.jpeg";
 
-export default function HomePage() {
+export default function HomePage({ onSuccess }) {
   const [password, setPassword] = useState("");
   const [errorMessage, setErrorMessage] = useState("");
 
@@ -15,7 +15,7 @@ export default function HomePage() {
     }
 
     setErrorMessage("");
-    console.log("Correct password");
+    onSuccess();
   };
 
   return (
@@ -28,7 +28,11 @@ export default function HomePage() {
 
       <div className={styles.card}>
         <div className={styles.imageWrap}>
-          <img className={styles.image} src={HomeCatImage} alt="Cat" />
+          <img
+            className={styles.image}
+            src={HomeCatImage}
+            alt="Imagen de inicio"
+          />
         </div>
 
         <form className={styles.form} onSubmit={handleSubmit}>
@@ -39,17 +43,24 @@ export default function HomePage() {
             type="password"
             value={password}
             placeholder="Escribe aquí…"
-            onChange={(e) => setPassword(e.target.value)}
+            onChange={(e) => {
+              setPassword(e.target.value);
+              if (errorMessage) setErrorMessage("");
+            }}
           />
 
           <button className={styles.button} type="submit">
             Entrar
           </button>
 
-          {errorMessage && <p className={styles.error}>{errorMessage}</p>}
+          {errorMessage && (
+            <p className={styles.error}>{errorMessage}</p>
+          )}
         </form>
 
-        <p className={styles.footer}>Tip: no importa mayúsculas 😉</p>
+        <p className={styles.footer}>
+          Tip: no importa mayúsculas :p
+        </p>
       </div>
     </div>
   );

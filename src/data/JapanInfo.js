@@ -9,13 +9,13 @@ export const JapanCities =[
     {
         id: 1,
         title: "Tokio",
-        description: "Mira, por obvias razones, quiero empezar en Tokio, una ciudad que nunca se queda quieta. Muchas luces, calles llenas de vida y esa sensación de pertenecer aquí. No sé cómo explicarlo, pero sé que tú sientes lo mismo.",
+        description: "Mira, por obvias razones, quiero empezar en Tokio, para mi la ciudad mas hermosa del mundo, una ciudad que nunca se queda quieta. Muchas luces, calles llenas de vida y esa sensación de sentirse en un sueño y pertenecer aquí por alguna razón. No sé cómo explicarlo, pero sé que tú sientes lo mismo.",
         image: Tokio,
     },
     {
         id: 2,
         title: "Kioto",
-        description: "Seguimos con Kioto que es ese lugar donde todo se siente en calma. Hay un montón de paz y una sensación de comodidad, es como estar en casa. Y curiosamente, me recuerda a ti, porque transmites eso.",
+        description: "Seguimos con Kioto que es ese lugar donde todo se siente en calma, la vibra cambia en todas las estaciones del año. Pero de todas formas hay un montón de paz y una sensación de comodidad, es como estar en casa. Y la verdad, me recuerda a ti.",
         image: Kioto,
     },
     {
@@ -26,18 +26,20 @@ export const JapanCities =[
     },
     {
         id: 4,
-        description: "Se que te encantan los carros y encontre esta foto y parecemos nosotros lit :p",
+        title: "JDM",
+        description: "Se que te encantan los carros y como no hablar de ellos, y más pq son mundialmente conocidos por la calidad Japonesa (Encontré esta foto y parecemos nosotros lit :p).",
         image: JDM,
     },
     {
         id: 5,
-        description: "Aquí te voy a hacer tener un poco de hambre JAJAJAJ",
+        title: "Comida",
+        description: "Aquí te voy a hacer tener un poco de hambre JAJAJAJ, aunque tu seas más de comerte una arepita, si vas a Japón ninmodo que no te comas un ramen pues daaaa.",
         image: Food,
     },
     {
         id: 6,
         title: "Osaka",
-        description: "Osaka es la cocina de Japón, y por eso quise dejarla para el final. Quisiera poder pasear aquí contigo, tranquilos, disfrutando de una ciudad sin estrés porque disfruto bastante tu compañía.",
+        description: "Y por último pero no menos importante, Osaka es literalmente la cocina de Japón, y por eso quise dejarla para el final. Quisiera poder pasear aquí contigo, tranquilos, disfrutando de una ciudad sin estrés porque a pesar de que estemos en uno de los mejores paises del mundo, que sentido tiene si no puedo disfrutar de su platica y compañía.",
         image: Osaka,
     }
 ];
